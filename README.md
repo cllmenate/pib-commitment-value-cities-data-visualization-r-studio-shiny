@@ -67,9 +67,6 @@ A interface apresenta:
 - Incluir downloads de relatórios (HTML/PDF) e exportação de tabelas filtradas.
 - Adicionar documentação e testes básicos para garantir reprodutibilidade.
 
-## Licença
-Nenhuma licença está especificada no repositório. Recomenda-se adicionar um arquivo `LICENSE` (por exemplo, MIT, GPL-3.0) se desejar estabelecer termos de uso e contribuição.
-
 ## Contribuições
 Contribuições são bem-vindas. Abra issues para:
 - correções e melhorias nas visualizações;
@@ -77,5 +74,8 @@ Contribuições são bem-vindas. Abra issues para:
 - melhoria do tratamento de dados;
 - adição de exemplos e testes.
 
-## Contato
-Para dúvidas ou sugestões: abra uma issue neste repositório.
+## Licença
+Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## Autores / Contato
+* **Nattam Pereira** - *Trabalho inicial* - Copyright (c) 2025
